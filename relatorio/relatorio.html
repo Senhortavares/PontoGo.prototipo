@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Ponto - Relatório</title>
+  <link rel="stylesheet" href="./relatorio.css">
+  <link rel="stylesheet" href="../index.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">WP</div>
+        <div>
+          <div class="text-sm">Sistema</div>
+          <div class="font-semibold">Web Ponto</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-item" onclick="window.location.href='../index.html'">Painel</div>
+        <div class="nav-item" onclick="window.location.href='../usuario/usuario.html'">Funcionários</div>
+        <div class="nav-item active" onclick="window.location.href='./relatorio.html'">Relatórios</div>
+        <div class="nav-item" onclick="window.location.href='../form/form.html'">Cadrastros</div>
+      </nav>
+    </aside>
+
+    <main>
+      <div class="header">
+        <h1>Relatório Diário</h1>
+      </div>
+
+      <div class="grid-cards">
+        <div class="card">
+          <div class="card-title">Pontos registrados</div>
+          <div id="pontosTotais" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Funcionários presentes</div>
+          <div id="funcionariosPresentes" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Pendências</div>
+          <div id="pendenciasRelatorio" class="card-value">0</div>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>Resumo de Funcionários</h2>
+        <div id="resumoFuncionarios" class="employee-summary"></div>
+      </section>
+
+      <section class="card">
+        <h2>Gráfico de Pontos Semanais</h2>
+        <canvas id="graficoSemana"></canvas>
+      </section>
+
+      <div class="export-buttons">
+        <button class="btn btn-pdf" onclick="exportarPDF()">Baixar PDF</button>
+        <button class="btn btn-excel" onclick="exportarExcel()">Baixar Excel</button>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>

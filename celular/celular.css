@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body.mobile-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #04305c;
+  color: #1e293b;
+}
+
+/* ------------------------
+   Moldura estilo celular (somente em telas grandes)
+-------------------------*/
+.mobile-preview {
+  background: #fff;
+  border-radius: 40px;
+  padding: 25px 20px;
+  width: 360px;
+  min-height: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15), inset 0 0 4px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+/* Notch superior simulando câmera */
+.mobile-preview::before {
+  content: "";
+  width: 100px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ------------------------
+   Títulos e textos
+-------------------------*/
+.mobile-preview h2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #3b82f6;
+}
+
+.mobile-preview p {
+  font-size: 0.95rem;
+  color: #475569;
+  text-align: center;
+}
+
+/* ------------------------
+   Formulários
+-------------------------*/
+.mobile-preview select,
+.mobile-preview input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.3s;
+  width: 100%;
+}
+
+.mobile-preview select:focus,
+.mobile-preview input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+/* ------------------------
+   Relógio
+-------------------------*/
+.mobile-clock {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 10px;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+}
+
+/* ------------------------
+   Botão
+-------------------------*/
+.mobile-btn {
+  background: #3b82f6;
+  color: #fff;
+  font-size: 1rem;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.mobile-btn:hover {
+  background: #2563eb;
+}
+
+/* ------------------------
+   Mensagem
+-------------------------*/
+#mensagem {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #16a34a;
+}
+
+/* ------------------------
+   Responsividade
+   → Quando abrir em celular real, some a moldura
+-------------------------*/
+@media (max-width: 768px) {
+  body.mobile-body {
+    background: #fff;
+    align-items: flex-start;
+  }
+
+  .mobile-preview {
+    box-shadow: none;
+    border-radius: 0;
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .mobile-preview::before {
+    display: none;
+  }
+}

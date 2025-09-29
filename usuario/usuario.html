@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Ponto - Funcionário</title>
+  <link rel="stylesheet" href="./usuario.css">
+  <link rel="stylesheet" href="../index.css">
+    <script src="../script.js" defer></script>
+ 
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">WP</div>
+      <div>
+        <div class="text-sm">Sistema</div>
+        <div class="font-semibold">Web Ponto</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-item" onclick="window.location.href='../index.html'">Painel</div>
+      <div class="nav-item active" onclick="window.location.href='./usuario.html'">Funcionários</div>
+      <div class="nav-item" onclick="window.location.href='../relatorio/relatorio.html'">Relatório</div>
+      <div class="nav-item" onclick="window.location.href='../form/form.html'">Cadrastros</div>
+    </nav>
+  </aside>
+
+  <main>
+    <div class="funcionario-header">
+      <img src="foto-funcionario.jpg" alt="Foto do Funcionário" class="foto-funcionario">
+      <div>
+        <h1 id="nomeFuncionario">Funcionário</h1>
+        <p id="infoFuncionario">Relatório de pontos registrados.</p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Histórico de Pontos</h2>
+      <ul id="historico"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Gráfico</h2>
+      <canvas id="graficoFuncionario"></canvas>
+    </section>
+  </main>
+
+
+</body>
+</html>

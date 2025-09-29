@@ -1,0 +1,192 @@
+/* ------------------------
+   Layout Geral
+-------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fa;
+  color: #2d3436;
+}
+
+/* ------------------------
+   Sidebar
+-------------------------*/
+.sidebar {
+  width: 240px;
+  background: #1e293b;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.sidebar-logo {
+  width: 40px;
+  height: 40px;
+  background: #3b82f6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav-item {
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  background: #334155;
+}
+
+.nav-item.active {
+  background: #3b82f6;
+  color: #fff;
+}
+
+/* ------------------------
+   Main
+-------------------------*/
+main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* ------------------------
+   Cabeçalho do Funcionário
+-------------------------*/
+.funcionario-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.foto-funcionario {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3b82f6;
+}
+
+.funcionario-header h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.funcionario-header p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* ------------------------
+   Cards
+-------------------------*/
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #1e293b;
+}
+
+/* Histórico */
+#historico {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#historico li {
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+#historico li:nth-child(even) {
+  background: #e2e8f0;
+}
+
+/* Gráfico */
+canvas {
+  width: 100% !important;
+  height: 280px !important;
+}
+
+/* ------------------------
+   Responsividade
+-------------------------*/
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+  }
+
+  .sidebar-header {
+    display: none;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .funcionario-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .foto-funcionario {
+    width: 70px;
+    height: 70px;
+  }
+}

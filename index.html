@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Ponto - Painel</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <!-- menu -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">WP</div>
+        <div>
+          <div class="text-sm">Sistema</div>
+          <div class="font-semibold">Web Ponto</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-item active">Painel</div>
+        <div class="nav-item" onclick="window.location.href='usuario/usuario.html'">Funcionários</div>
+        <div class="nav-item" onclick="window.location.href='relatorio/relatorio.html'">Relatório</div>
+        <div class="nav-item" onclick="window.location.href='form/form.html'">Cadrastros</div>
+
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+      <div class="header">
+        <h1>Painel de Controle</h1>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid-cards">
+        <div class="card">
+          <div class="card-title">Pontos hoje</div>
+          <div id="pontosHoje" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Funcionários ativos</div>
+          <div id="funcionariosAtivos" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Pendências</div>
+          <div id="pendencias" class="card-value">0</div>
+        </div>
+      </div>
+
+      <!-- Funcionários -->
+      <section class="card">
+        <div class="card-header">
+          <h2>Funcionários</h2>
+          <button onclick="window.location.href='./form/form.html'" class="btn">Cadastrar Funcionário</button>
+          <button onclick="window.location.href='../celular/celular.html'" class="btn">Adicionar Ponto</button>
+        </div>
+        <div id="listaFuncionarios" class="employee-list"></div>
+      </section>
+
+      <!-- Gráfico de Pontos -->
+      <section class="card">
+        <h2>Gráfico de Pontos</h2>
+        <canvas id="graficoPontos"></canvas>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

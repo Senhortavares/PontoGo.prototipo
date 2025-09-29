@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Ponto - App</title>
+  <link rel="stylesheet" href="../celular/celular.css">
+  <link rel="stylesheet" href="../index.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="mobile-body">
+  <div class="mobile-preview">
+    <h2>Web Ponto</h2>
+    <p>Escolha a função antes do ponto:</p>
+    <select id="funcao">
+      <option value="">Selecione a função</option>
+      <option value="supressao">Supressão</option>
+      <option value="fundacao">Fundação</option>
+      <option value="acesso">Acesso</option>
+    </select>
+
+    <p>Escolha seu encarregado:</p>
+    <select id="encarregado">
+      <option value="">Selecione o encarregado</option>
+      <option value="anderson">Anderson</option>
+      <option value="miguel">Miguel</option>
+      <option value="mario">Mário</option>
+    </select>
+
+    <input id="funcionario" placeholder="Nome ou Matricula" />
+
+    <div class="mobile-clock" id="clock">00:00</div>
+
+    <button class="mobile-btn" id="btnEntrada" onclick="baterEntrada()">Bater Entrada</button>
+    <button class="mobile-btn" id="btnSaida" onclick="baterSaida()" disabled>Bater Saída</button>
+    <button class="mobile-btn" onclick="window.location.href='../index.html'">Voltar</button>
+
+    <p id="mensagem"></p>
+  </div>
+
+  <!-- <script src="script.js" defer></script> -->
+</body>
+</html>
